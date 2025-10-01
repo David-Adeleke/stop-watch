@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <button class="themeBtn">Dark Mode</button>
+  </header>
+  <main class="container">
+    <div>
+      <button class="clear">CLEAR</button>
+    </div>
+
+    <div class="timer-container">
+      <div class="time-numbers">
+        <p id="hours">00</p>
+        <span>:</span>
+        <p id="minutes">00</p>
+        <span>:</span>
+        <p id="seconds">00</p>
+        <p class="milli-seconds" id="milli-seconds">000</p>
+      </div>
+
+      <div class="btn">
+        <button class="start-stop">START</button>
+        <button class="lap">LAP</button>
+        <button class="reset">RESET</button>
+      </div>
+    </div>
+    <div class="laps">
+      <h2>Lap Record</h2>
+
+    </div>
+  </main>
+  <footer>Copyright &copy; 2025 David Adeleke</footer>
+  <script src="./main.js"></script>
+</body>
+</html>
