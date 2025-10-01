@@ -86,12 +86,15 @@ header button:hover {
   font-weight: 800;
   font-size: 1.2em;
   color: white;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  transition: all 0.2s ease-in-out;
 }
 
 .start-stop:hover, .reset:hover, .lap:hover {
   cursor: pointer;
   background-color: rgb(130, 130, 64);
   transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
 }
 
 .laps {
